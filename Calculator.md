@@ -1,0 +1,1 @@
+This file references the calculator found at https://speckledhunger.github.io/calc_GUI. All code is entirely my own.
