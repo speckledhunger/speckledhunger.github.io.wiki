@@ -1,0 +1,1 @@
+This is documentation for various calculators that I have made. All code of is my own.
