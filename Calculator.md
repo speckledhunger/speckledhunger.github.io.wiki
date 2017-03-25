@@ -9,3 +9,5 @@ This is the documentation for my graphical calculator interface. All code used i
             document.getElementById("num2").innerHTML = document.getElementById("num2").innerHTML + "1"
           }
     }
+
+The JavaScript above is the code written for one of the number buttons on the calculator. The top half tests to see if the 'num' variable is equal to one, and then adds a 'zero' to the end of the string, mimicking an actual calculator. The bottom half tests to see if the 'num' variable is equal to two and then adds the 'zero' to the end of the string. I have only included one number function because although there are ten, there are only a few slight alterations between them.
