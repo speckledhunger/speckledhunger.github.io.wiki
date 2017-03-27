@@ -14,10 +14,11 @@ The JavaScript above is the code written for one of the number buttons on the ca
 
 <button class="inputted" id="num1" onclick="switchnum1()"></button>
 
-function switchnum1(){
+    function switchnum1(){
       num = 1
       document.getElementById("num1").innerHTML = ""
     }
+
 
 The preceding code changes the 'num' variable to '1' and clears the 'num1' button. The 'num1' button displays the first number involved in the equation. This is also repeated later in the form of the second button. The 'num' variable manages which number is actively being changed, the first or the second.
 
