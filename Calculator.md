@@ -12,7 +12,7 @@ This is the documentation for my graphical calculator interface. All code used i
 
 The JavaScript above is the code written for one of the number buttons on the calculator. The top half tests to see if the 'num' variable is equal to one, and then adds a 'zero' to the end of the string, mimicking an actual calculator. The bottom half tests to see if the 'num' variable is equal to two and then adds the 'zero' to the end of the string. I have only included one number function because although there are ten, there are only a few slight alterations between them. I used a function so that the button can be clicked at any time.
 
-  <button class="inputted" id="num1" onclick="switchnum1()"></button>
+  <button class="inputted" id="num1" onclick="switchnum1()">0</button>
 
     function switchnum1(){
       num = 1
