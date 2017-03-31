@@ -20,7 +20,7 @@ The JavaScript above is the code written for one of the number buttons on the ca
     }
 
 
-The preceding code changes the 'num' variable to '1' and clears the 'num1' button. The 'num1' button displays the first number involved in the equation. This is also repeated later in the form of the second button. The 'num' variable manages which number is actively being changed, the first or the second.
+The preceding code changes the 'num' variable to '1' and clears the 'num1' button. The 'num1' button displays the first number involved in the equation. This is also repeated later in the form of the second button. The 'num' variable manages which number is actively being changed, the first or the second. It also resets the 'num1' button by removing all the text and replacing it with nothing, shown by two quotation marks directly next to each other ("").
 
     <button class="signinput" id="multiply" onclick="multiply()">Multiply</button>
 
@@ -29,3 +29,6 @@ The preceding code changes the 'num' variable to '1' and clears the 'num1' butto
       document.getElementById("sign").innerHTML = "*"
         switchnum2()
     }
+
+
+This code block sets the 'sign' variable to '1' which is used to identify the code needed later, in the calculation process. After the 'sign' variable has been set to '1', the 'sign' element is targeted and the text within it is changed to the sign, in this case the multiplication sign (*), to communicate to the user what function they are carrying out. It then automatically switches the number being edited to '2' by calling upon the function explained earlier, this saves time for the user, preventing them from having to manually switch.
