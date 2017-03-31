@@ -32,3 +32,15 @@ The preceding code changes the 'num' variable to '1' and clears the 'num1' butto
 
 
 This code block sets the 'sign' variable to '1' which is used to identify the code needed later, in the calculation process. After the 'sign' variable has been set to '1', the 'sign' element is targeted and the text within it is changed to the sign, in this case the multiplication sign (*), to communicate to the user what function they are carrying out. It then automatically switches the number being edited to '2' by calling upon the function explained earlier, this saves time for the user, preventing them from having to manually switch.
+
+    function reset(){
+      document.getElementById("num1").innerHTML = ""
+      document.getElementById("sign").innerHTML = ""
+      document.getElementById("num2").innerHTML = ""
+      document.getElementById("calculate").innerHTML = ""
+      num = 1
+      sign = 0
+    }
+
+This function resets the calculator back to its default state (what it is when the webpage is reloaded) by setting each of the elements that are being changed to nothing, and setting all variables involved to their default state. This is called upon by a button, using the 'onclick' attribute.
+
