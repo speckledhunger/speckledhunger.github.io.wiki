@@ -44,9 +44,9 @@ This code block sets the 'sign' variable to '1' which is used to identify the co
 
 This function resets the calculator back to its default state (what it is when the webpage is reloaded) by setting each of the elements that are being changed to nothing, and setting all variables involved to their default state. This is called upon by a button, using the 'onclick' attribute.
     
-function solve(){
+    function solve(){
       if (sign === 1){
-          answer = parseInt(document.getElementById("num1").innerHTML) * parseInt(document.getElementById("num2").innerHTML)
+          answer = parseInt(document.getElementById("num1").innerHTML) *    parseInt(document.getElementById("num2").innerHTML)
       }
       document.getElementById("calculate").innerHTML = answer
     }
