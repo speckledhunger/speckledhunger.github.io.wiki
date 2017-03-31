@@ -51,4 +51,4 @@ This function resets the calculator back to its default state (what it is when t
       document.getElementById("calculate").innerHTML = answer
     }
 
-This is just a small 
+This is just a small section of the actual calculating code. First, (I didn't include this here for simplicity's sake) it tests whether one of the 'num' variables is equal to 'Pi'.
