@@ -22,7 +22,7 @@ The JavaScript above is the code written for one of the number buttons on the ca
 
 The preceding code changes the 'num' variable to '1' and clears the 'num1' button. The 'num1' button displays the first number involved in the equation. This is also repeated later in the form of the second button. The 'num' variable manages which number is actively being changed, the first or the second.
 
-
+    <button class="signinput" id="multiply" onclick="multiply()">Multiply</button>
 
     function multiply(){
       sign = 1
