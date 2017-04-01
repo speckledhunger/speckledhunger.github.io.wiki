@@ -52,3 +52,14 @@ This function resets the calculator back to its default state (what it is when t
     }
 
 This is just a small section of the actual calculating code. First, (I didn't include this here for simplicity's sake) it tests whether one of the 'num' variables is equal to Pi. Then it checks to see if the 'sign' variable mentioned earlier is equal to a certain value and then executes the calculation code that corresponds to the sign being used.
+
+    function recyc(){
+      document.getElementById("num1").innerHTML = document.getElementById("calculate").innerHTML
+      document.getElementById("sign").innerHTML = ""
+      document.getElementById("num2").innerHTML = ""
+      document.getElementById("calculate").innerHTML = ""
+      num = 2
+      sign = 0
+      }
+
+This code block recycles the answer and sets it as the first 'num' element. It clears all other elements that are being changed during the calculations and then sets the 'num' variable to '2' and the sign variable to '0' (this just changes the sign to an unassigned value).
