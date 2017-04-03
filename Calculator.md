@@ -71,3 +71,5 @@ This code block recycles the answer and sets it as the first 'num' element. It c
             document.getElementById("num2").innerHTML = Math.PI
           }
     }
+
+This function is called upon when the 'Pi' button is pressed. It checks the value of the 'num' variable and sets the corresponding number to Pi.
