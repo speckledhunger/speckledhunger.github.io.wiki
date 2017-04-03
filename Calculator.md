@@ -73,3 +73,5 @@ This code block recycles the answer and sets it as the first 'num' element. It c
     }
 
 This function is called upon when the 'Pi' button is pressed. It checks the value of the 'num' variable and sets the corresponding number to Pi.
+
+I added a system that shows the user which number they have selected. This is done through the use of classes and CSS.
