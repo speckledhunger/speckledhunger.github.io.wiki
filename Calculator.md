@@ -63,3 +63,11 @@ This is just a small section of the actual calculating code. First, (I didn't in
       }
 
 This code block recycles the answer and sets it as the first 'num' element. It clears all other elements that are being changed during the calculations and then sets the 'num' variable to '2' and the sign variable to '0' (this just changes the sign to an unassigned value).
+
+    function pi() {
+            if (num === 1){
+          document.getElementById("num1").innerHTML = Math.PI
+          } else if (num === 2){
+            document.getElementById("num2").innerHTML = Math.PI
+          }
+    }
