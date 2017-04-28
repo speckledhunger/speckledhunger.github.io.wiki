@@ -17,10 +17,12 @@ The JavaScript above is the code written for one of the number buttons on the ca
     function switchnum1(){
       num = 1
       document.getElementById("num1").innerHTML = ""
+      document.getElementById("num1").className = "selected"
+      document.getElementById("num2").className = "inputted"
     }
 
 
-The preceding code changes the 'num' variable to '1' and clears the 'num1' button. The 'num1' button displays the first number involved in the equation. This is also repeated later in the form of the second button. The 'num' variable manages which number is actively being changed, the first or the second. It also resets the 'num1' button by removing all the text and replacing it with nothing, shown by two quotation marks directly next to each other ("").
+The preceding code changes the 'num' variable to '1' and clears the 'num1' button. The 'num1' button displays the first number involved in the equation. This is also repeated later in the form of the second button. The 'num' variable manages which number is actively being changed, the first or the second. It also resets the 'num1' button by removing all the text and replacing it with nothing, shown by two quotation marks directly next to each other (""). The two lines of code at the bottom manage which number is shown to be selected, it adds no functionality but it makes it easier for the user. it does this through classes, the "selected" class is the exact same as the "inputted" class except it adds a red border to the selected one.
 
     <button class="signinput" id="multiply" onclick="multiply()">Multiply</button>
 
@@ -73,5 +75,3 @@ This code block recycles the answer and sets it as the first 'num' element. It c
     }
 
 This function is called upon when the 'Pi' button is pressed. It checks the value of the 'num' variable and sets the corresponding number to Pi.
-
-I added a system that shows the user which number they have selected. This is done through the use of classes and CSS.
