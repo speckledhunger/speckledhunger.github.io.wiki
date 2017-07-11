@@ -10,7 +10,7 @@ This is the documentation for my graphical calculator interface. All code used i
           }
     }
 
-The JavaScript above is the code written for one of the number buttons on the calculator. The top half tests to see if the 'num' variable is equal to one, and then adds a 'zero' to the end of the string, mimicking an actual calculator. The bottom half tests to see if the 'num' variable is equal to two and then adds the 'zero' to the end of the string. I have only included one number function because although there are ten, there are only a few slight alterations between them. I used a function so that the button can be clicked at any time.
+The JavaScript above is the code written for one of the number buttons on the calculator. The top half tests to see if the 'num' variable is equal to one, and then adds a 'one' to the end of the string, mimicking an actual calculator. The bottom half tests to see if the 'num' variable is equal to two and then adds the 'zero' to the end of the string. I have only included one number function because although there are ten, there are only a few slight alterations between them. I used a function so that the button can be clicked at any time.
 
     <button class="inputted" id="num1" onclick="switchnum1()"></button>
 
@@ -53,7 +53,7 @@ This function resets the calculator back to its default state (what it is when t
       document.getElementById("calculate").innerHTML = answer
     }
 
-This is just a small section of the actual calculating code. it uses parseFloat to ensure that decimal and integer numbers are being calculated correctly removing, as i had in a previous version, code specifically attaining to Pi
+This is just a small section of the actual calculating code. it uses parseFloat to ensure that decimal and integer numbers are being calculated correctly removing, as i had in a previous version, code specifically attaining to Pi.
     function recyc(){
       document.getElementById("num1").innerHTML = document.getElementById("calculate").innerHTML
       document.getElementById("sign").innerHTML = ""
