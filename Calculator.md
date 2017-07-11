@@ -48,13 +48,12 @@ This function resets the calculator back to its default state (what it is when t
     
     function solve(){
       if (sign === 1){
-          answer = parseInt(document.getElementById("num1").innerHTML) *    parseInt(document.getElementById("num2").innerHTML)
+          answer = parseFloat(document.getElementById("num1").innerHTML) *    parseFloat(document.getElementById("num2").innerHTML)
       }
       document.getElementById("calculate").innerHTML = answer
     }
 
-This is just a small section of the actual calculating code. First, (I didn't include this here for simplicity's sake) it tests whether one of the 'num' variables is equal to Pi. Then it checks to see if the 'sign' variable mentioned earlier is equal to a certain value and then executes the calculation code that corresponds to the sign being used.
-
+This is just a small section of the actual calculating code. it uses parseFloat to ensure that decimal and integer numbers are being calculated correctly removing, as i had in a previous version, code specifically attaining to Pi
     function recyc(){
       document.getElementById("num1").innerHTML = document.getElementById("calculate").innerHTML
       document.getElementById("sign").innerHTML = ""
