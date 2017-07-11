@@ -54,6 +54,7 @@ This function resets the calculator back to its default state (what it is when t
     }
 
 This is just a small section of the actual calculating code. it uses parseFloat to ensure that decimal and integer numbers are being calculated correctly removing, as i had in a previous version, code specifically attaining to Pi.
+    
     function recyc(){
       document.getElementById("num1").innerHTML = document.getElementById("calculate").innerHTML
       document.getElementById("sign").innerHTML = ""
