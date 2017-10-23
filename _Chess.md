@@ -2,4 +2,8 @@ This Wiki page contains information about the Chess game and Instructions for th
 
 **Activating Castling and Promotion (Pawn to Queen):**
 
-`
+Tick the box to enable the feature. Once a feature has been enabled, the said feature occurs when certain criteria are met.
+
+**Advanced Saving:**
+
+These options enable for multiple save files, extra pieces to save and altering the default layout. To add another piece to the board that is unable to be produced during regular gameplay (e.g. A ninth pawn on your side) then '**Save**' and click '**Advanced Options**'. Then select the colour and piece type using the dropdown menus, select the number of the piece (9 in our example due to the ninth pawn being added) and then type in the coordinate of the desired piece using the format **\_x\_** where x is from 1 to 64 inclusive. Adding **multiple save files** is simple. type in the save file you want to edit or view (0 to 999 inclusive) then click the option. If you want to be able to edit the file using the regular save buttons click '**Select File**' and close the options. Finally, to alter the **default layout** simply save using file '0'.
