@@ -1,6 +1,7 @@
 This Wiki page contains information about the Chess game and Instructions for the advanced options, available for users wanting to add more customisation to their experience.
 
 **Activating Castling and Promotion (Pawn to Queen):**
+
 The boxes are already ticked upon loading of the web page.
 Tick the box to enable the feature. Once a feature has been enabled, the said feature occurs when certain criteria are met.
 
