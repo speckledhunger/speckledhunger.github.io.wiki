@@ -11,4 +11,4 @@ These options enable for multiple save files, extra pieces to save and altering 
 
 **Gameplay:**
 
-To play the game simply click on the piece you want to move and some squares may turn yellow (if they don't you cannot move that piece). Click on a yellow square to move your piece.
+To play the game simply click on the piece you want to move and some squares may turn yellow (if they don't you cannot move that piece). Click on a yellow square to move your piece. Red squares mean a piece can be taken. If there are yellow squares but you wish to move another piece click **'Reset turn'**.
